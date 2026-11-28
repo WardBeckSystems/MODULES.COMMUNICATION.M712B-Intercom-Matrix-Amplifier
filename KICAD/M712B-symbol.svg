@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 939 2167" font-family="Overpass Mono, ui-monospace, monospace">
+<title>M712B: M712B Intercom Matrix Amplifier (Communication), Ward-Beck Systems. Pinout from RTO.json.</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="215.4" y="219.8" width="508.0" height="1727.2" fill="#E4EAF8" stroke="#2A4E9A" stroke-width="2.5"/>
+<line x1="164.6" y1="321.4" x2="215.4" y2="321.4" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="321.4" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="321.4" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-1-A</text>
+<text x="190.0" y="317.4" font-size="10" text-anchor="middle" fill="#2E6B34">6</text>
+<line x1="164.6" y1="346.8" x2="215.4" y2="346.8" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="346.8" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="346.8" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-1-B</text>
+<text x="190.0" y="342.8" font-size="10" text-anchor="middle" fill="#2E6B34">F</text>
+<line x1="164.6" y1="397.6" x2="215.4" y2="397.6" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="397.6" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="397.6" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-2-A</text>
+<text x="190.0" y="393.6" font-size="10" text-anchor="middle" fill="#2E6B34">7</text>
+<line x1="164.6" y1="423.0" x2="215.4" y2="423.0" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="423.0" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="423.0" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-2-B</text>
+<text x="190.0" y="419.0" font-size="10" text-anchor="middle" fill="#2E6B34">H</text>
+<line x1="164.6" y1="473.8" x2="215.4" y2="473.8" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="473.8" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="473.8" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-3-A</text>
+<text x="190.0" y="469.8" font-size="10" text-anchor="middle" fill="#2E6B34">8</text>
+<line x1="164.6" y1="499.2" x2="215.4" y2="499.2" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="499.2" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="499.2" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-3-B</text>
+<text x="190.0" y="495.2" font-size="10" text-anchor="middle" fill="#2E6B34">J</text>
+<line x1="164.6" y1="550.0" x2="215.4" y2="550.0" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="550.0" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="550.0" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-4-A</text>
+<text x="190.0" y="546.0" font-size="10" text-anchor="middle" fill="#2E6B34">9</text>
+<line x1="164.6" y1="575.4" x2="215.4" y2="575.4" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="575.4" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="575.4" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-4-B</text>
+<text x="190.0" y="571.4" font-size="10" text-anchor="middle" fill="#2E6B34">K</text>
+<line x1="164.6" y1="626.2" x2="215.4" y2="626.2" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="626.2" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="626.2" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-5-A</text>
+<text x="190.0" y="622.2" font-size="10" text-anchor="middle" fill="#2E6B34">10</text>
+<line x1="164.6" y1="651.6" x2="215.4" y2="651.6" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="651.6" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="651.6" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-5-B</text>
+<text x="190.0" y="647.6" font-size="10" text-anchor="middle" fill="#2E6B34">L</text>
+<line x1="164.6" y1="702.4" x2="215.4" y2="702.4" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="702.4" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="702.4" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-6-A</text>
+<text x="190.0" y="698.4" font-size="10" text-anchor="middle" fill="#2E6B34">11</text>
+<line x1="164.6" y1="727.8" x2="215.4" y2="727.8" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="727.8" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="727.8" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-6-B</text>
+<text x="190.0" y="723.8" font-size="10" text-anchor="middle" fill="#2E6B34">M</text>
+<line x1="164.6" y1="778.6" x2="215.4" y2="778.6" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="778.6" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="778.6" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-7-A</text>
+<text x="190.0" y="774.6" font-size="10" text-anchor="middle" fill="#2E6B34">12</text>
+<line x1="164.6" y1="804.0" x2="215.4" y2="804.0" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="804.0" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="804.0" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-7-B</text>
+<text x="190.0" y="800.0" font-size="10" text-anchor="middle" fill="#2E6B34">N</text>
+<line x1="164.6" y1="854.8" x2="215.4" y2="854.8" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="854.8" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="854.8" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-8-A</text>
+<text x="190.0" y="850.8" font-size="10" text-anchor="middle" fill="#2E6B34">13</text>
+<line x1="164.6" y1="880.2" x2="215.4" y2="880.2" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="880.2" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="880.2" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-8-B</text>
+<text x="190.0" y="876.2" font-size="10" text-anchor="middle" fill="#2E6B34">P</text>
+<line x1="164.6" y1="931.0" x2="215.4" y2="931.0" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="931.0" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="931.0" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-9-A</text>
+<text x="190.0" y="927.0" font-size="10" text-anchor="middle" fill="#2E6B34">14</text>
+<line x1="164.6" y1="956.4" x2="215.4" y2="956.4" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="956.4" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="956.4" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-9-B</text>
+<text x="190.0" y="952.4" font-size="10" text-anchor="middle" fill="#2E6B34">R</text>
+<line x1="164.6" y1="1007.2" x2="215.4" y2="1007.2" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="1007.2" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="1007.2" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-10-A</text>
+<text x="190.0" y="1003.2" font-size="10" text-anchor="middle" fill="#2E6B34">15</text>
+<line x1="164.6" y1="1032.6" x2="215.4" y2="1032.6" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="1032.6" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="1032.6" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-10-B</text>
+<text x="190.0" y="1028.6" font-size="10" text-anchor="middle" fill="#2E6B34">S</text>
+<line x1="164.6" y1="1083.4" x2="215.4" y2="1083.4" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="1083.4" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="1083.4" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-11-A</text>
+<text x="190.0" y="1079.4" font-size="10" text-anchor="middle" fill="#2E6B34">16</text>
+<line x1="164.6" y1="1108.8" x2="215.4" y2="1108.8" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="1108.8" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="1108.8" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-11-B</text>
+<text x="190.0" y="1104.8" font-size="10" text-anchor="middle" fill="#2E6B34">T</text>
+<line x1="164.6" y1="1159.6" x2="215.4" y2="1159.6" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="1159.6" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="1159.6" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-12-A</text>
+<text x="190.0" y="1155.6" font-size="10" text-anchor="middle" fill="#2E6B34">17</text>
+<line x1="164.6" y1="1185.0" x2="215.4" y2="1185.0" stroke="#2E6B34" stroke-width="2"/>
+<circle cx="164.6" cy="1185.0" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
+<text x="223.0" y="1185.0" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">MATRIX-INPUT-12-B</text>
+<text x="190.0" y="1181.0" font-size="10" text-anchor="middle" fill="#2E6B34">U</text>
+<line x1="164.6" y1="1235.8" x2="215.4" y2="1235.8" stroke="#7A4E2A" stroke-width="2"/>
+<circle cx="164.6" cy="1235.8" r="3" fill="#fff" stroke="#7A4E2A" stroke-width="1.5"/>
+<text x="223.0" y="1235.8" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">CROSSPOINT-6-CONTROL</text>
+<text x="190.0" y="1231.8" font-size="10" text-anchor="middle" fill="#7A4E2A">3</text>
+<line x1="164.6" y1="1286.6" x2="215.4" y2="1286.6" stroke="#7A4E2A" stroke-width="2"/>
+<circle cx="164.6" cy="1286.6" r="3" fill="#fff" stroke="#7A4E2A" stroke-width="1.5"/>
+<text x="223.0" y="1286.6" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">CROSSPOINT-5-CONTROL</text>
+<text x="190.0" y="1282.6" font-size="10" text-anchor="middle" fill="#7A4E2A">4</text>
+<line x1="164.6" y1="1337.4" x2="215.4" y2="1337.4" stroke="#7A4E2A" stroke-width="2"/>
+<circle cx="164.6" cy="1337.4" r="3" fill="#fff" stroke="#7A4E2A" stroke-width="1.5"/>
+<text x="223.0" y="1337.4" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">CROSSPOINT-4-CONTROL</text>
+<text x="190.0" y="1333.4" font-size="10" text-anchor="middle" fill="#7A4E2A">5</text>
+<line x1="164.6" y1="1388.2" x2="215.4" y2="1388.2" stroke="#7A4E2A" stroke-width="2"/>
+<circle cx="164.6" cy="1388.2" r="3" fill="#fff" stroke="#7A4E2A" stroke-width="1.5"/>
+<text x="223.0" y="1388.2" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">CROSSPOINT-12-CONTROL</text>
+<text x="190.0" y="1384.2" font-size="10" text-anchor="middle" fill="#7A4E2A">18</text>
+<line x1="164.6" y1="1439.0" x2="215.4" y2="1439.0" stroke="#7A4E2A" stroke-width="2"/>
+<circle cx="164.6" cy="1439.0" r="3" fill="#fff" stroke="#7A4E2A" stroke-width="1.5"/>
+<text x="223.0" y="1439.0" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">CROSSPOINT-11-CONTROL</text>
+<text x="190.0" y="1435.0" font-size="10" text-anchor="middle" fill="#7A4E2A">19</text>
+<line x1="164.6" y1="1489.8" x2="215.4" y2="1489.8" stroke="#7A4E2A" stroke-width="2"/>
+<circle cx="164.6" cy="1489.8" r="3" fill="#fff" stroke="#7A4E2A" stroke-width="1.5"/>
+<text x="223.0" y="1489.8" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">CROSSPOINT-10-CONTROL</text>
+<text x="190.0" y="1485.8" font-size="10" text-anchor="middle" fill="#7A4E2A">20</text>
+<line x1="164.6" y1="1540.6" x2="215.4" y2="1540.6" stroke="#7A4E2A" stroke-width="2"/>
+<circle cx="164.6" cy="1540.6" r="3" fill="#fff" stroke="#7A4E2A" stroke-width="1.5"/>
+<text x="223.0" y="1540.6" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">CROSSPOINT-3-CONTROL</text>
+<text x="190.0" y="1536.6" font-size="10" text-anchor="middle" fill="#7A4E2A">C</text>
+<line x1="164.6" y1="1591.4" x2="215.4" y2="1591.4" stroke="#7A4E2A" stroke-width="2"/>
+<circle cx="164.6" cy="1591.4" r="3" fill="#fff" stroke="#7A4E2A" stroke-width="1.5"/>
+<text x="223.0" y="1591.4" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">CROSSPOINT-2-CONTROL</text>
+<text x="190.0" y="1587.4" font-size="10" text-anchor="middle" fill="#7A4E2A">D</text>
+<line x1="164.6" y1="1642.2" x2="215.4" y2="1642.2" stroke="#7A4E2A" stroke-width="2"/>
+<circle cx="164.6" cy="1642.2" r="3" fill="#fff" stroke="#7A4E2A" stroke-width="1.5"/>
+<text x="223.0" y="1642.2" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">CROSSPOINT-1-CONTROL</text>
+<text x="190.0" y="1638.2" font-size="10" text-anchor="middle" fill="#7A4E2A">E</text>
+<line x1="164.6" y1="1693.0" x2="215.4" y2="1693.0" stroke="#7A4E2A" stroke-width="2"/>
+<circle cx="164.6" cy="1693.0" r="3" fill="#fff" stroke="#7A4E2A" stroke-width="1.5"/>
+<text x="223.0" y="1693.0" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">CROSSPOINT-9-CONTROL</text>
+<text x="190.0" y="1689.0" font-size="10" text-anchor="middle" fill="#7A4E2A">V</text>
+<line x1="164.6" y1="1743.8" x2="215.4" y2="1743.8" stroke="#7A4E2A" stroke-width="2"/>
+<circle cx="164.6" cy="1743.8" r="3" fill="#fff" stroke="#7A4E2A" stroke-width="1.5"/>
+<text x="223.0" y="1743.8" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">CROSSPOINT-8-CONTROL</text>
+<text x="190.0" y="1739.8" font-size="10" text-anchor="middle" fill="#7A4E2A">W</text>
+<line x1="164.6" y1="1794.6" x2="215.4" y2="1794.6" stroke="#7A4E2A" stroke-width="2"/>
+<circle cx="164.6" cy="1794.6" r="3" fill="#fff" stroke="#7A4E2A" stroke-width="1.5"/>
+<text x="223.0" y="1794.6" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">CROSSPOINT-7-CONTROL</text>
+<text x="190.0" y="1790.6" font-size="10" text-anchor="middle" fill="#7A4E2A">X</text>
+<line x1="774.2" y1="321.4" x2="723.4" y2="321.4" stroke="#1F5F8B" stroke-width="2"/>
+<circle cx="774.2" cy="321.4" r="3" fill="#fff" stroke="#1F5F8B" stroke-width="1.5"/>
+<text x="715.8" y="321.4" font-size="12.7" dominant-baseline="middle" text-anchor="end" fill="#1f1e1c">BUS-CASCADE-INPUT-A</text>
+<text x="748.8" y="317.4" font-size="10" text-anchor="middle" fill="#1F5F8B">21</text>
+<line x1="774.2" y1="346.8" x2="723.4" y2="346.8" stroke="#1F5F8B" stroke-width="2"/>
+<circle cx="774.2" cy="346.8" r="3" fill="#fff" stroke="#1F5F8B" stroke-width="1.5"/>
+<text x="715.8" y="346.8" font-size="12.7" dominant-baseline="middle" text-anchor="end" fill="#1f1e1c">BUS-CASCADE-INPUT-B</text>
+<text x="748.8" y="342.8" font-size="10" text-anchor="middle" fill="#1F5F8B">Y</text>
+<line x1="774.2" y1="397.6" x2="723.4" y2="397.6" stroke="#1F5F8B" stroke-width="2"/>
+<circle cx="774.2" cy="397.6" r="3" fill="#fff" stroke="#1F5F8B" stroke-width="1.5"/>
+<text x="715.8" y="397.6" font-size="12.7" dominant-baseline="middle" text-anchor="end" fill="#1f1e1c">BUS-OUTPUT-A</text>
+<text x="748.8" y="393.6" font-size="10" text-anchor="middle" fill="#1F5F8B">2</text>
+<line x1="774.2" y1="423.0" x2="723.4" y2="423.0" stroke="#1F5F8B" stroke-width="2"/>
+<circle cx="774.2" cy="423.0" r="3" fill="#fff" stroke="#1F5F8B" stroke-width="1.5"/>
+<text x="715.8" y="423.0" font-size="12.7" dominant-baseline="middle" text-anchor="end" fill="#1f1e1c">BUS-OUTPUT-B</text>
+<text x="748.8" y="419.0" font-size="10" text-anchor="middle" fill="#1F5F8B">B</text>
+<line x1="469.4" y1="169.0" x2="469.4" y2="219.8" stroke="#A52A22" stroke-width="2"/>
+<circle cx="469.4" cy="169.0" r="3" fill="#fff" stroke="#A52A22" stroke-width="1.5"/>
+<text x="469.4" y="227.4" font-size="12.7" dominant-baseline="middle" text-anchor="end" fill="#1f1e1c" transform="rotate(-90 469.4 227.4)">+25V</text>
+<text x="465.4" y="194.4" font-size="10" text-anchor="middle" fill="#A52A22" transform="rotate(-90 465.4 194.4)">1</text>
+<line x1="469.4" y1="1997.8" x2="469.4" y2="1947.0" stroke="#333333" stroke-width="2"/>
+<circle cx="469.4" cy="1997.8" r="3" fill="#fff" stroke="#333333" stroke-width="1.5"/>
+<text x="469.4" y="1939.4" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c" transform="rotate(-90 469.4 1939.4)">GROUND</text>
+<text x="465.4" y="1972.4" font-size="10" text-anchor="middle" fill="#333333" transform="rotate(-90 465.4 1972.4)">22</text>
+<text x="469.4" y="101.6" font-size="14" font-weight="700" text-anchor="middle" fill="#2A4E9A">M712B</text>
+<text x="469.4" y="2065.2" font-size="11" text-anchor="middle" fill="#6d6a63">Communication · RTO-144 · Ward-Beck Systems</text>
+</svg>
